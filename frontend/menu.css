@@ -1,0 +1,255 @@
+/* =========================================================
+   MATRIMONIAL SITE — MENU PAGE (Unified & Polished)
+   ========================================================= */
+
+/* === Reset === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+}
+
+/* === Background with Blur === */
+body {
+  background: url("./images/WhatsApp\ Image\ 2025-09-26\ at\ 8.30.03\ PM.jpeg") center/cover no-repeat fixed;
+  position: relative;
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: inherit;
+  filter: blur(6px) brightness(0.9);
+  z-index: -1;
+}
+
+/* =========================================================
+   MATRIMONIAL SITE — GLOBAL HEADER (UNIFIED & POLISHED)
+   ========================================================= */
+
+/* --- Header Container --- */
+.site-header {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 80px; /* fixed navbar height */
+  padding: 0 1.8rem;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+}
+
+/* --- Logo --- */
+.site-logo {
+  height: 68px;         /* consistent logo height across all pages */
+  width: auto;
+  object-fit: contain;
+  display: block;
+  transition: transform 0.2s ease;
+  filter: drop-shadow(0 0 2px rgba(0,0,0,0.4));
+}
+.site-logo:hover {
+  transform: scale(1.03);
+}
+
+@media (max-width: 600px) {
+  .site-logo { height: 45px; }
+}
+
+/* --- Navbar Links --- */
+.header-right {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+}
+
+.header-right a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+  padding: 6px 0;
+  transition: color 0.3s, border-bottom 0.3s;
+}
+
+.header-right a:hover,
+.header-right a.active {
+  color: #ff6f61;
+  border-bottom: 2px solid #ff6f61;
+}
+
+/* --- Mobile Navbar --- */
+@media (max-width: 768px) {
+  .site-header {
+    height: 65px;
+    padding: 0 1rem;
+  }
+  .header-right {
+    justify-content: center;
+    gap: 12px;
+  }
+  .header-right a {
+    font-size: 0.85rem;
+    padding: 5px 0;
+  }
+}
+
+/* Mobile navbar */
+@media (max-width: 768px) {
+  .header-right {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+  .header-right a {
+    font-size: 0.85rem;
+    padding: 6px 10px;
+  }
+}
+
+/* =========================================================
+   FOOTER (unified theme)
+   ========================================================= */
+footer {
+  background: rgba(0,0,0,0.75);
+  color: #ddd;
+  text-align: center;
+  font-size: 0.85rem;
+  padding: 0.7rem 0.4rem;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+/* =========================================================
+   MAIN SECTION
+   ========================================================= */
+main {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 120px 20px 60px;
+  box-sizing: border-box;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 12px;
+  padding: 2rem;
+  max-width: 1000px;
+  width: 100%;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+/* =========================================================
+   DASHBOARD HEADING
+   ========================================================= */
+.card h2 {
+  color: #0077cc;
+  margin-bottom: 2.5rem;
+  font-size: 1.8rem;
+  letter-spacing: 0.5px;
+}
+
+/* =========================================================
+   MENU GRID
+   ========================================================= */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+/* =========================================================
+   MENU CARDS
+   ========================================================= */
+.menu-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 2rem 1rem;
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #0077cc;
+  text-decoration: none;
+  border: 1px solid rgba(0,0,0,0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease, color 0.25s ease;
+}
+
+.menu-card:hover {
+  background: #ff6f61;
+  color: #fff;
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+}
+
+/* =========================================================
+   PROFILE CARD (Optional)
+   ========================================================= */
+.profile-card {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 1rem;
+  margin: 10px auto;
+  width: 90%;
+  max-width: 320px;
+  text-align: left;
+}
+
+.profile-card.highlight {
+  border: 2px solid #0077cc;
+  background: #e9f3ff;
+}
+
+.profile-card h3 {
+  color: #0077cc;
+  margin-bottom: 5px;
+}
+
+.profile-card p {
+  color: #333;
+  font-size: 0.9rem;
+}
+
+.self-note {
+  color: #555;
+  font-size: 0.85rem;
+  font-style: italic;
+}
+
+/* =========================================================
+   RESPONSIVE DESIGN
+   ========================================================= */
+@media (max-width: 600px) {
+  .menu-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+  .menu-card {
+    padding: 1.2rem;
+    font-size: 1rem;
+  }
+  main {
+    padding: 100px 10px 40px;
+  }
+  .card {
+    padding: 1.2rem;
+  }
+  footer {
+    font-size: 0.8rem;
+    padding: 0.6rem;
+  }
+}

@@ -1,0 +1,178 @@
+[
+{
+  "model": "accounts.user",
+  "pk": 3,
+  "fields": {
+    "is_superuser": true,
+    "full_name": "Girija Sukumar Chikhale",
+    "email": "girijachikhale@gmail.com",
+    "password": "pbkdf2_sha256$720000$L438nGwWi3VykZhzcAF97C$45lNSHMUQ6K7A4WqnR3/d6licS8hAW0iMonvglQR62k=",
+    "created_at": "2025-09-29T14:39:30.099Z",
+    "last_login": "2025-10-01T15:08:30.856Z",
+    "is_active": true,
+    "is_staff": true,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 4,
+  "fields": {
+    "is_superuser": false,
+    "full_name": "Coco Chikhale",
+    "email": "coco@gmail.com",
+    "password": "pbkdf2_sha256$720000$o8k9gzF7JRrF5ydhSk6AwF$SKye+d0tVm7RROD+AxLKrrk+YAxQT47uZgaPQNBSS28=",
+    "created_at": "2025-09-29T14:44:05.341Z",
+    "last_login": null,
+    "is_active": true,
+    "is_staff": false,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 5,
+  "fields": {
+    "is_superuser": false,
+    "full_name": "siddhi naik",
+    "email": "candy@gmail.com",
+    "password": "pbkdf2_sha256$720000$GgHPb3bnAOsvzoOh33UPOS$5cFuisNEmiF+uchdjSZuaatKhAhTQaIpBRxdINBt0TU=",
+    "created_at": "2025-09-29T14:52:31.662Z",
+    "last_login": null,
+    "is_active": true,
+    "is_staff": false,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 6,
+  "fields": {
+    "is_superuser": true,
+    "full_name": "Kaveri Madiwal",
+    "email": "kaveri@gmail.com",
+    "password": "pbkdf2_sha256$720000$dg6xFXN58cVDddPMJbCvit$QhDVhoJt22eHl97KddmNraJ1QF+WNGcA38SHzMOKzB4=",
+    "created_at": "2025-09-29T14:55:13.060Z",
+    "last_login": null,
+    "is_active": true,
+    "is_staff": true,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 7,
+  "fields": {
+    "is_superuser": false,
+    "full_name": "Girish Kamble",
+    "email": "girish@example.com",
+    "password": "pbkdf2_sha256$720000$onTFAfhAO6RsKrbfCKWcEK$eXReMDuMxAYeW8NfRS2rzKEmSxDd3Skiju0MLzZHJFs=",
+    "created_at": "2025-09-29T18:04:15.034Z",
+    "last_login": null,
+    "is_active": true,
+    "is_staff": false,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 8,
+  "fields": {
+    "is_superuser": false,
+    "full_name": "Test User",
+    "email": "test@example.com",
+    "password": "pbkdf2_sha256$720000$5CZK6Vnx2NvnAlLnPUM9wf$0b0zGrAcuK009RcNJ/IhaP55dxRGNLg6ic6u72yB/HU=",
+    "created_at": "2025-09-29T18:10:42.573Z",
+    "last_login": null,
+    "is_active": true,
+    "is_staff": false,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 9,
+  "fields": {
+    "is_superuser": false,
+    "full_name": "Girija Test",
+    "email": "girijacocco@gmail.com",
+    "password": "pbkdf2_sha256$720000$HPUKDRywtwo8naiuZNwVTE$LcsqMnzz4j14NlxiNM4iBUo5mU54QKqqIwDMJR/SOLc=",
+    "created_at": "2025-10-01T15:06:04.808Z",
+    "last_login": null,
+    "is_active": true,
+    "is_staff": false,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 10,
+  "fields": {
+    "is_superuser": false,
+    "full_name": "Girija Test",
+    "email": "newuser@gmail.com",
+    "password": "pbkdf2_sha256$720000$QBxFqazeg7Lwb55pmJR2FA$XPbisTVbn7YsYkjDN9w7AJTYiZY1vmaMVV137DpaFY0=",
+    "created_at": "2025-10-01T15:13:19.047Z",
+    "last_login": "2025-10-04T15:22:13.490Z",
+    "is_active": true,
+    "is_staff": false,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 12,
+  "fields": {
+    "is_superuser": true,
+    "full_name": "Girija Chikhale",
+    "email": "Candy@gmail.com",
+    "password": "pbkdf2_sha256$720000$WmZpG1t14oAJfAFr4MeZ72$MLD7/zzx6XybZIRWw9HPQ6x6NVDKRQJ+w3PAf2dnybA=",
+    "created_at": "2025-10-04T12:39:12.524Z",
+    "last_login": "2025-10-06T12:58:50.260Z",
+    "is_active": true,
+    "is_staff": true,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 13,
+  "fields": {
+    "is_superuser": false,
+    "full_name": "abtab",
+    "email": "abtab@gmail.com",
+    "password": "pbkdf2_sha256$720000$Ch0nMsvCOnwJl4qe3uTcF8$5r3FDZx/giUtcvfWrkj8/w+mGx+jHHMNwE9hvlvnaVY=",
+    "created_at": "2025-10-04T15:23:49.641Z",
+    "last_login": "2025-10-04T15:24:04.338Z",
+    "is_active": true,
+    "is_staff": false,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 14,
+  "fields": {
+    "is_superuser": false,
+    "full_name": "Sheetal mali",
+    "email": "sheetal@gmail.com",
+    "password": "pbkdf2_sha256$720000$89646qft0yxALNluFZdLie$B7lDxwKQlSrjl6k8tRp/7DELQqITmstlx2uGVaVKDHM=",
+    "created_at": "2025-10-06T12:51:13.717Z",
+    "last_login": "2025-10-06T13:02:00.925Z",
+    "is_active": true,
+    "is_staff": false,
+    "groups": [],
+    "user_permissions": []
+  }
+}
+]

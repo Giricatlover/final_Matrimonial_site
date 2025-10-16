@@ -1,0 +1,1735 @@
+[
+{
+  "model": "admin.logentry",
+  "pk": 1,
+  "fields": {
+    "action_time": "2025-09-29T14:44:05.342Z",
+    "user": 3,
+    "content_type": 6,
+    "object_id": "4",
+    "object_repr": "coco@gmail.com",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 2,
+  "fields": {
+    "action_time": "2025-09-29T14:52:31.663Z",
+    "user": 3,
+    "content_type": 6,
+    "object_id": "5",
+    "object_repr": "candy@gmail.com",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 3,
+  "fields": {
+    "action_time": "2025-09-29T14:55:13.061Z",
+    "user": 3,
+    "content_type": 6,
+    "object_id": "6",
+    "object_repr": "kaveri@gmail.com",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 4,
+  "fields": {
+    "action_time": "2025-09-29T14:56:51.561Z",
+    "user": 3,
+    "content_type": 6,
+    "object_id": "6",
+    "object_repr": "kaveri@gmail.com",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Is staff\", \"Superuser status\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 5,
+  "fields": {
+    "action_time": "2025-09-29T15:12:23.551Z",
+    "user": 3,
+    "content_type": 7,
+    "object_id": "2",
+    "object_repr": "Girija Sukumar Chikhale",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 6,
+  "fields": {
+    "action_time": "2025-09-29T15:14:07.157Z",
+    "user": 3,
+    "content_type": 10,
+    "object_id": "1",
+    "object_repr": "Kaveri Madiwal likes Girija Sukumar Chikhale",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 7,
+  "fields": {
+    "action_time": "2025-09-29T15:14:26.430Z",
+    "user": 3,
+    "content_type": 11,
+    "object_id": "1",
+    "object_repr": "siddhi naik shortlisted Girija Sukumar Chikhale",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 8,
+  "fields": {
+    "action_time": "2025-09-29T15:14:49.218Z",
+    "user": 3,
+    "content_type": 9,
+    "object_id": "1",
+    "object_repr": "Girija Sukumar Chikhale → Kaveri Madiwal (accepted)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 9,
+  "fields": {
+    "action_time": "2025-09-29T15:15:15.650Z",
+    "user": 3,
+    "content_type": 12,
+    "object_id": "1",
+    "object_repr": "Msg 1: girijachikhale@gmail.com → kaveri@gmail.com (hello)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 10,
+  "fields": {
+    "action_time": "2025-09-29T15:17:54.682Z",
+    "user": 3,
+    "content_type": 7,
+    "object_id": "3",
+    "object_repr": "Kaveri Madiwal",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}, {\"added\": {\"name\": \"photo\", \"object\": \"Kaveri Madiwal - public\"}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 11,
+  "fields": {
+    "action_time": "2025-10-02T13:17:45.805Z",
+    "user": 3,
+    "content_type": 9,
+    "object_id": "2",
+    "object_repr": "Girija Test → Girija Sukumar Chikhale (accepted)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 12,
+  "fields": {
+    "action_time": "2025-10-02T13:18:06.165Z",
+    "user": 3,
+    "content_type": 10,
+    "object_id": "2",
+    "object_repr": "Girija Test likes Girija Test",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 13,
+  "fields": {
+    "action_time": "2025-10-02T13:18:21.476Z",
+    "user": 3,
+    "content_type": 11,
+    "object_id": "2",
+    "object_repr": "Girija Test shortlisted Girija Sukumar Chikhale",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 14,
+  "fields": {
+    "action_time": "2025-10-02T13:21:31.339Z",
+    "user": 3,
+    "content_type": 8,
+    "object_id": "2",
+    "object_repr": "Girija Test - public",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 15,
+  "fields": {
+    "action_time": "2025-10-02T13:21:53.500Z",
+    "user": 3,
+    "content_type": 8,
+    "object_id": "3",
+    "object_repr": "Girija Sukumar Chikhale - private",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 16,
+  "fields": {
+    "action_time": "2025-10-02T13:41:40.950Z",
+    "user": 3,
+    "content_type": 9,
+    "object_id": "2",
+    "object_repr": "Girija Test → Girija Sukumar Chikhale (accepted)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Message\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 17,
+  "fields": {
+    "action_time": "2025-10-02T13:42:23.844Z",
+    "user": 3,
+    "content_type": 12,
+    "object_id": "2",
+    "object_repr": "Msg 2: newuser@gmail.com → girijachikhale@gmail.com (hi i am new user)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 18,
+  "fields": {
+    "action_time": "2025-10-03T15:06:37.471Z",
+    "user": 3,
+    "content_type": 12,
+    "object_id": "2",
+    "object_repr": "Msg 2: newuser@gmail.com → kaveri@gmail.com (hi i am new user)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Receiver\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 19,
+  "fields": {
+    "action_time": "2025-10-04T13:17:53.055Z",
+    "user": 12,
+    "content_type": 12,
+    "object_id": "6",
+    "object_repr": "Msg 6: girijachikhale@gmail.com → newuser@gmail.com (hi)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 20,
+  "fields": {
+    "action_time": "2025-10-04T13:23:32.547Z",
+    "user": 12,
+    "content_type": 12,
+    "object_id": "6",
+    "object_repr": "Msg 6: girijachikhale@gmail.com → newuser@gmail.com (hello)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Text\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 21,
+  "fields": {
+    "action_time": "2025-10-04T13:38:03.145Z",
+    "user": 12,
+    "content_type": 12,
+    "object_id": "6",
+    "object_repr": "Msg 6: girijachikhale@gmail.com → newuser@gmail.com (i am fine)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Text\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 22,
+  "fields": {
+    "action_time": "2025-10-04T13:38:31.493Z",
+    "user": 12,
+    "content_type": 12,
+    "object_id": "6",
+    "object_repr": "Msg 6: girijachikhale@gmail.com → newuser@gmail.com (i am fine)",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 23,
+  "fields": {
+    "action_time": "2025-10-04T13:38:51.505Z",
+    "user": 12,
+    "content_type": 12,
+    "object_id": "12",
+    "object_repr": "Msg 12: girijachikhale@gmail.com → newuser@gmail.com (did u had tea)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 24,
+  "fields": {
+    "action_time": "2025-10-04T14:23:43.690Z",
+    "user": 12,
+    "content_type": 12,
+    "object_id": "15",
+    "object_repr": "Msg 15: girijachikhale@gmail.com → newuser@gmail.com (i am fine)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 25,
+  "fields": {
+    "action_time": "2025-10-04T14:23:54.199Z",
+    "user": 12,
+    "content_type": 12,
+    "object_id": "15",
+    "object_repr": "Msg 15: girijachikhale@gmail.com → newuser@gmail.com (i am fine)",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 26,
+  "fields": {
+    "action_time": "2025-10-06T13:06:07.266Z",
+    "user": 12,
+    "content_type": 12,
+    "object_id": "17",
+    "object_repr": "Msg 17: sheetal@gmail.com → kaveri@gmail.com (hello, how r u?)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 27,
+  "fields": {
+    "action_time": "2025-10-06T13:06:46.806Z",
+    "user": 12,
+    "content_type": 12,
+    "object_id": "18",
+    "object_repr": "Msg 18: kaveri@gmail.com → sheetal@gmail.com (hello, i am fine and)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 1,
+  "fields": {
+    "name": "Can add log entry",
+    "content_type": 1,
+    "codename": "add_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 2,
+  "fields": {
+    "name": "Can change log entry",
+    "content_type": 1,
+    "codename": "change_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 3,
+  "fields": {
+    "name": "Can delete log entry",
+    "content_type": 1,
+    "codename": "delete_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 4,
+  "fields": {
+    "name": "Can view log entry",
+    "content_type": 1,
+    "codename": "view_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 5,
+  "fields": {
+    "name": "Can add permission",
+    "content_type": 2,
+    "codename": "add_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 6,
+  "fields": {
+    "name": "Can change permission",
+    "content_type": 2,
+    "codename": "change_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 7,
+  "fields": {
+    "name": "Can delete permission",
+    "content_type": 2,
+    "codename": "delete_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 8,
+  "fields": {
+    "name": "Can view permission",
+    "content_type": 2,
+    "codename": "view_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 9,
+  "fields": {
+    "name": "Can add group",
+    "content_type": 3,
+    "codename": "add_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 10,
+  "fields": {
+    "name": "Can change group",
+    "content_type": 3,
+    "codename": "change_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 11,
+  "fields": {
+    "name": "Can delete group",
+    "content_type": 3,
+    "codename": "delete_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 12,
+  "fields": {
+    "name": "Can view group",
+    "content_type": 3,
+    "codename": "view_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 13,
+  "fields": {
+    "name": "Can add content type",
+    "content_type": 4,
+    "codename": "add_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 14,
+  "fields": {
+    "name": "Can change content type",
+    "content_type": 4,
+    "codename": "change_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 15,
+  "fields": {
+    "name": "Can delete content type",
+    "content_type": 4,
+    "codename": "delete_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 16,
+  "fields": {
+    "name": "Can view content type",
+    "content_type": 4,
+    "codename": "view_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 17,
+  "fields": {
+    "name": "Can add session",
+    "content_type": 5,
+    "codename": "add_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 18,
+  "fields": {
+    "name": "Can change session",
+    "content_type": 5,
+    "codename": "change_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 19,
+  "fields": {
+    "name": "Can delete session",
+    "content_type": 5,
+    "codename": "delete_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 20,
+  "fields": {
+    "name": "Can view session",
+    "content_type": 5,
+    "codename": "view_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 21,
+  "fields": {
+    "name": "Can add user",
+    "content_type": 6,
+    "codename": "add_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 22,
+  "fields": {
+    "name": "Can change user",
+    "content_type": 6,
+    "codename": "change_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 23,
+  "fields": {
+    "name": "Can delete user",
+    "content_type": 6,
+    "codename": "delete_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 24,
+  "fields": {
+    "name": "Can view user",
+    "content_type": 6,
+    "codename": "view_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 25,
+  "fields": {
+    "name": "Can add profile",
+    "content_type": 7,
+    "codename": "add_profile"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 26,
+  "fields": {
+    "name": "Can change profile",
+    "content_type": 7,
+    "codename": "change_profile"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 27,
+  "fields": {
+    "name": "Can delete profile",
+    "content_type": 7,
+    "codename": "delete_profile"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 28,
+  "fields": {
+    "name": "Can view profile",
+    "content_type": 7,
+    "codename": "view_profile"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 29,
+  "fields": {
+    "name": "Can add photo",
+    "content_type": 8,
+    "codename": "add_photo"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 30,
+  "fields": {
+    "name": "Can change photo",
+    "content_type": 8,
+    "codename": "change_photo"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 31,
+  "fields": {
+    "name": "Can delete photo",
+    "content_type": 8,
+    "codename": "delete_photo"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 32,
+  "fields": {
+    "name": "Can view photo",
+    "content_type": 8,
+    "codename": "view_photo"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 33,
+  "fields": {
+    "name": "Can add connection request",
+    "content_type": 9,
+    "codename": "add_connectionrequest"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 34,
+  "fields": {
+    "name": "Can change connection request",
+    "content_type": 9,
+    "codename": "change_connectionrequest"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 35,
+  "fields": {
+    "name": "Can delete connection request",
+    "content_type": 9,
+    "codename": "delete_connectionrequest"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 36,
+  "fields": {
+    "name": "Can view connection request",
+    "content_type": 9,
+    "codename": "view_connectionrequest"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 37,
+  "fields": {
+    "name": "Can add like",
+    "content_type": 10,
+    "codename": "add_like"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 38,
+  "fields": {
+    "name": "Can change like",
+    "content_type": 10,
+    "codename": "change_like"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 39,
+  "fields": {
+    "name": "Can delete like",
+    "content_type": 10,
+    "codename": "delete_like"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 40,
+  "fields": {
+    "name": "Can view like",
+    "content_type": 10,
+    "codename": "view_like"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 41,
+  "fields": {
+    "name": "Can add shortlist",
+    "content_type": 11,
+    "codename": "add_shortlist"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 42,
+  "fields": {
+    "name": "Can change shortlist",
+    "content_type": 11,
+    "codename": "change_shortlist"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 43,
+  "fields": {
+    "name": "Can delete shortlist",
+    "content_type": 11,
+    "codename": "delete_shortlist"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 44,
+  "fields": {
+    "name": "Can view shortlist",
+    "content_type": 11,
+    "codename": "view_shortlist"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 45,
+  "fields": {
+    "name": "Can add message",
+    "content_type": 12,
+    "codename": "add_message"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 46,
+  "fields": {
+    "name": "Can change message",
+    "content_type": 12,
+    "codename": "change_message"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 47,
+  "fields": {
+    "name": "Can delete message",
+    "content_type": 12,
+    "codename": "delete_message"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 48,
+  "fields": {
+    "name": "Can view message",
+    "content_type": 12,
+    "codename": "view_message"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 49,
+  "fields": {
+    "name": "Can add subscription plan",
+    "content_type": 13,
+    "codename": "add_subscriptionplan"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 50,
+  "fields": {
+    "name": "Can change subscription plan",
+    "content_type": 13,
+    "codename": "change_subscriptionplan"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 51,
+  "fields": {
+    "name": "Can delete subscription plan",
+    "content_type": 13,
+    "codename": "delete_subscriptionplan"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 52,
+  "fields": {
+    "name": "Can view subscription plan",
+    "content_type": 13,
+    "codename": "view_subscriptionplan"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 53,
+  "fields": {
+    "name": "Can add payment log",
+    "content_type": 14,
+    "codename": "add_paymentlog"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 54,
+  "fields": {
+    "name": "Can change payment log",
+    "content_type": 14,
+    "codename": "change_paymentlog"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 55,
+  "fields": {
+    "name": "Can delete payment log",
+    "content_type": 14,
+    "codename": "delete_paymentlog"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 56,
+  "fields": {
+    "name": "Can view payment log",
+    "content_type": 14,
+    "codename": "view_paymentlog"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 57,
+  "fields": {
+    "name": "Can add user subscription",
+    "content_type": 15,
+    "codename": "add_usersubscription"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 58,
+  "fields": {
+    "name": "Can change user subscription",
+    "content_type": 15,
+    "codename": "change_usersubscription"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 59,
+  "fields": {
+    "name": "Can delete user subscription",
+    "content_type": 15,
+    "codename": "delete_usersubscription"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 60,
+  "fields": {
+    "name": "Can view user subscription",
+    "content_type": 15,
+    "codename": "view_usersubscription"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 61,
+  "fields": {
+    "name": "Can add dashboard setting",
+    "content_type": 16,
+    "codename": "add_dashboardsetting"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 62,
+  "fields": {
+    "name": "Can change dashboard setting",
+    "content_type": 16,
+    "codename": "change_dashboardsetting"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 63,
+  "fields": {
+    "name": "Can delete dashboard setting",
+    "content_type": 16,
+    "codename": "delete_dashboardsetting"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 64,
+  "fields": {
+    "name": "Can view dashboard setting",
+    "content_type": 16,
+    "codename": "view_dashboardsetting"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 65,
+  "fields": {
+    "name": "Can add site setting",
+    "content_type": 17,
+    "codename": "add_sitesetting"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 66,
+  "fields": {
+    "name": "Can change site setting",
+    "content_type": 17,
+    "codename": "change_sitesetting"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 67,
+  "fields": {
+    "name": "Can delete site setting",
+    "content_type": 17,
+    "codename": "delete_sitesetting"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 68,
+  "fields": {
+    "name": "Can view site setting",
+    "content_type": 17,
+    "codename": "view_sitesetting"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 1,
+  "fields": {
+    "app_label": "admin",
+    "model": "logentry"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 2,
+  "fields": {
+    "app_label": "auth",
+    "model": "permission"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 3,
+  "fields": {
+    "app_label": "auth",
+    "model": "group"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 4,
+  "fields": {
+    "app_label": "contenttypes",
+    "model": "contenttype"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 5,
+  "fields": {
+    "app_label": "sessions",
+    "model": "session"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 6,
+  "fields": {
+    "app_label": "accounts",
+    "model": "user"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 7,
+  "fields": {
+    "app_label": "profiles",
+    "model": "profile"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 8,
+  "fields": {
+    "app_label": "profiles",
+    "model": "photo"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 9,
+  "fields": {
+    "app_label": "interactions",
+    "model": "connectionrequest"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 10,
+  "fields": {
+    "app_label": "interactions",
+    "model": "like"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 11,
+  "fields": {
+    "app_label": "interactions",
+    "model": "shortlist"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 12,
+  "fields": {
+    "app_label": "chat",
+    "model": "message"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 13,
+  "fields": {
+    "app_label": "payments",
+    "model": "subscriptionplan"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 14,
+  "fields": {
+    "app_label": "payments",
+    "model": "paymentlog"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 15,
+  "fields": {
+    "app_label": "payments",
+    "model": "usersubscription"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 16,
+  "fields": {
+    "app_label": "adminpanel",
+    "model": "dashboardsetting"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 17,
+  "fields": {
+    "app_label": "adminpanel",
+    "model": "sitesetting"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "5eho7kxx8jl7u5ipb44davmp3azc0xhc",
+  "fields": {
+    "session_data": ".eJxVjEEOwiAQRe_C2hCgAQaX7j0DGWZAqgaS0q6Md9cmXej2v_f-S0Tc1hq3kZc4sziLSZx-t4T0yG0HfMd265J6W5c5yV2RBx3y2jk_L4f7d1Bx1G-d0WmmEgKYBOSK94oMlWIs6OSCsdnThMxQjC9BOe0APOVAblIGLIr3B_mYN_o:1v3F3q:2b-jAuzSUp8zC8CviqnntNGqj5aJ8WwMViOju7A6NTQ",
+    "expire_date": "2025-10-13T14:41:06.434Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "usc9arh463hw71qjmdn0tf08auv4764r",
+  "fields": {
+    "session_data": ".eJxVjL0OwyAQg9-FuUL8XYCO3fMM6AhcSVsRKSRT1XcvkTK0iyX7s_1mAfethL3lNcyJXZlU7PIbRpyeuR4kPbDeFz4tdVvnyI8KP2nj45Ly63Z2_w4KttLXHqwxhgiyRgLS5B1IGjx6nSTE7pWwYPXgJILTMVsSXbySCZXwyD5f9Y83kg:1v51YH:3T9PH1dYBd-OuocbkHwONQGPXiAUdaWS6bhcNmj7sAE",
+    "expire_date": "2025-10-18T12:39:53.922Z"
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 3,
+  "fields": {
+    "is_superuser": true,
+    "full_name": "Girija Sukumar Chikhale",
+    "email": "girijachikhale@gmail.com",
+    "password": "pbkdf2_sha256$720000$L438nGwWi3VykZhzcAF97C$45lNSHMUQ6K7A4WqnR3/d6licS8hAW0iMonvglQR62k=",
+    "created_at": "2025-09-29T14:39:30.099Z",
+    "last_login": "2025-10-01T15:08:30.856Z",
+    "is_active": true,
+    "is_staff": true,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 4,
+  "fields": {
+    "is_superuser": false,
+    "full_name": "Coco Chikhale",
+    "email": "coco@gmail.com",
+    "password": "pbkdf2_sha256$720000$o8k9gzF7JRrF5ydhSk6AwF$SKye+d0tVm7RROD+AxLKrrk+YAxQT47uZgaPQNBSS28=",
+    "created_at": "2025-09-29T14:44:05.341Z",
+    "last_login": null,
+    "is_active": true,
+    "is_staff": false,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 5,
+  "fields": {
+    "is_superuser": false,
+    "full_name": "siddhi naik",
+    "email": "candy@gmail.com",
+    "password": "pbkdf2_sha256$720000$GgHPb3bnAOsvzoOh33UPOS$5cFuisNEmiF+uchdjSZuaatKhAhTQaIpBRxdINBt0TU=",
+    "created_at": "2025-09-29T14:52:31.662Z",
+    "last_login": null,
+    "is_active": true,
+    "is_staff": false,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 6,
+  "fields": {
+    "is_superuser": true,
+    "full_name": "Kaveri Madiwal",
+    "email": "kaveri@gmail.com",
+    "password": "pbkdf2_sha256$720000$dg6xFXN58cVDddPMJbCvit$QhDVhoJt22eHl97KddmNraJ1QF+WNGcA38SHzMOKzB4=",
+    "created_at": "2025-09-29T14:55:13.060Z",
+    "last_login": null,
+    "is_active": true,
+    "is_staff": true,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 7,
+  "fields": {
+    "is_superuser": false,
+    "full_name": "Girish Kamble",
+    "email": "girish@example.com",
+    "password": "pbkdf2_sha256$720000$onTFAfhAO6RsKrbfCKWcEK$eXReMDuMxAYeW8NfRS2rzKEmSxDd3Skiju0MLzZHJFs=",
+    "created_at": "2025-09-29T18:04:15.034Z",
+    "last_login": null,
+    "is_active": true,
+    "is_staff": false,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 8,
+  "fields": {
+    "is_superuser": false,
+    "full_name": "Test User",
+    "email": "test@example.com",
+    "password": "pbkdf2_sha256$720000$5CZK6Vnx2NvnAlLnPUM9wf$0b0zGrAcuK009RcNJ/IhaP55dxRGNLg6ic6u72yB/HU=",
+    "created_at": "2025-09-29T18:10:42.573Z",
+    "last_login": null,
+    "is_active": true,
+    "is_staff": false,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 9,
+  "fields": {
+    "is_superuser": false,
+    "full_name": "Girija Test",
+    "email": "girijacocco@gmail.com",
+    "password": "pbkdf2_sha256$720000$HPUKDRywtwo8naiuZNwVTE$LcsqMnzz4j14NlxiNM4iBUo5mU54QKqqIwDMJR/SOLc=",
+    "created_at": "2025-10-01T15:06:04.808Z",
+    "last_login": null,
+    "is_active": true,
+    "is_staff": false,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 10,
+  "fields": {
+    "is_superuser": false,
+    "full_name": "Girija Test",
+    "email": "newuser@gmail.com",
+    "password": "pbkdf2_sha256$720000$QBxFqazeg7Lwb55pmJR2FA$XPbisTVbn7YsYkjDN9w7AJTYiZY1vmaMVV137DpaFY0=",
+    "created_at": "2025-10-01T15:13:19.047Z",
+    "last_login": "2025-10-04T15:22:13.490Z",
+    "is_active": true,
+    "is_staff": false,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 12,
+  "fields": {
+    "is_superuser": true,
+    "full_name": "Girija Chikhale",
+    "email": "Candy@gmail.com",
+    "password": "pbkdf2_sha256$720000$WmZpG1t14oAJfAFr4MeZ72$MLD7/zzx6XybZIRWw9HPQ6x6NVDKRQJ+w3PAf2dnybA=",
+    "created_at": "2025-10-04T12:39:12.524Z",
+    "last_login": "2025-10-06T12:58:50.260Z",
+    "is_active": true,
+    "is_staff": true,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 13,
+  "fields": {
+    "is_superuser": false,
+    "full_name": "abtab",
+    "email": "abtab@gmail.com",
+    "password": "pbkdf2_sha256$720000$Ch0nMsvCOnwJl4qe3uTcF8$5r3FDZx/giUtcvfWrkj8/w+mGx+jHHMNwE9hvlvnaVY=",
+    "created_at": "2025-10-04T15:23:49.641Z",
+    "last_login": "2025-10-04T15:24:04.338Z",
+    "is_active": true,
+    "is_staff": false,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 14,
+  "fields": {
+    "is_superuser": false,
+    "full_name": "Sheetal mali",
+    "email": "sheetal@gmail.com",
+    "password": "pbkdf2_sha256$720000$89646qft0yxALNluFZdLie$B7lDxwKQlSrjl6k8tRp/7DELQqITmstlx2uGVaVKDHM=",
+    "created_at": "2025-10-06T12:51:13.717Z",
+    "last_login": "2025-10-06T13:02:00.925Z",
+    "is_active": true,
+    "is_staff": false,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "profiles.profile",
+  "pk": 2,
+  "fields": {
+    "user": 3,
+    "age": 23,
+    "gender": "Female",
+    "marital_status": "single",
+    "religion": "Hindu",
+    "caste": "Maratha",
+    "mother_tongue": "Hindi",
+    "city": "Banglore",
+    "state": "Karnatake",
+    "country": "India",
+    "education": "Btech",
+    "occupation": "Teacher",
+    "income": "6 LPA",
+    "lifestyle": "Modern",
+    "height": "150.0",
+    "is_approved": true,
+    "created_at": "2025-09-29T15:12:23.548Z",
+    "updated_at": "2025-09-29T15:12:23.548Z"
+  }
+},
+{
+  "model": "profiles.profile",
+  "pk": 3,
+  "fields": {
+    "user": 6,
+    "age": 23,
+    "gender": "Female",
+    "marital_status": "single",
+    "religion": "Hindu",
+    "caste": "Maratha",
+    "mother_tongue": "Hindi",
+    "city": "Banglore",
+    "state": "Karnatake",
+    "country": "India",
+    "education": "Btech",
+    "occupation": "Teacher",
+    "income": "6 LPA",
+    "lifestyle": "Modern",
+    "height": "150.0",
+    "is_approved": true,
+    "created_at": "2025-09-29T15:17:54.677Z",
+    "updated_at": "2025-09-29T15:17:54.677Z"
+  }
+},
+{
+  "model": "profiles.profile",
+  "pk": 4,
+  "fields": {
+    "user": 10,
+    "age": 24,
+    "gender": "Female",
+    "marital_status": "single",
+    "religion": null,
+    "caste": null,
+    "mother_tongue": "",
+    "city": "",
+    "state": "",
+    "country": "",
+    "education": null,
+    "occupation": null,
+    "income": "",
+    "lifestyle": "",
+    "height": null,
+    "is_approved": true,
+    "created_at": "2025-10-02T12:53:46.974Z",
+    "updated_at": "2025-10-02T12:53:46.974Z"
+  }
+},
+{
+  "model": "profiles.profile",
+  "pk": 5,
+  "fields": {
+    "user": 13,
+    "age": 29,
+    "gender": "Male",
+    "marital_status": "single",
+    "religion": null,
+    "caste": null,
+    "mother_tongue": "",
+    "city": "",
+    "state": "",
+    "country": "",
+    "education": null,
+    "occupation": null,
+    "income": "",
+    "lifestyle": "",
+    "height": null,
+    "is_approved": false,
+    "created_at": "2025-10-04T15:24:51.132Z",
+    "updated_at": "2025-10-04T15:24:51.132Z"
+  }
+},
+{
+  "model": "profiles.profile",
+  "pk": 6,
+  "fields": {
+    "user": 14,
+    "age": 26,
+    "gender": "Female",
+    "marital_status": "single",
+    "religion": null,
+    "caste": null,
+    "mother_tongue": "",
+    "city": "",
+    "state": "",
+    "country": "",
+    "education": null,
+    "occupation": null,
+    "income": "",
+    "lifestyle": "",
+    "height": null,
+    "is_approved": false,
+    "created_at": "2025-10-06T13:04:47.026Z",
+    "updated_at": "2025-10-06T13:04:47.026Z"
+  }
+},
+{
+  "model": "profiles.photo",
+  "pk": 1,
+  "fields": {
+    "profile": 3,
+    "image": "photos/pexels-dreamlensproduction-2913125_XgTdvsV.jpg",
+    "privacy": "public",
+    "created_at": "2025-09-29T15:17:54.680Z"
+  }
+},
+{
+  "model": "profiles.photo",
+  "pk": 2,
+  "fields": {
+    "profile": 4,
+    "image": "photos/man-7796384_1280_d0xxrgJ_MV3HpBS.jpg",
+    "privacy": "public",
+    "created_at": "2025-10-02T13:21:31.334Z"
+  }
+},
+{
+  "model": "profiles.photo",
+  "pk": 3,
+  "fields": {
+    "profile": 2,
+    "image": "photos/dummy2_UyYBQiN.webp",
+    "privacy": "private",
+    "created_at": "2025-10-02T13:21:53.498Z"
+  }
+},
+{
+  "model": "interactions.like",
+  "pk": 1,
+  "fields": {
+    "user": 6,
+    "target_profile": 2,
+    "created_at": "2025-09-29T15:14:07.156Z"
+  }
+},
+{
+  "model": "interactions.like",
+  "pk": 2,
+  "fields": {
+    "user": 10,
+    "target_profile": 4,
+    "created_at": "2025-10-02T13:18:06.163Z"
+  }
+},
+{
+  "model": "interactions.shortlist",
+  "pk": 1,
+  "fields": {
+    "user": 5,
+    "target_profile": 2,
+    "created_at": "2025-09-29T15:14:26.428Z"
+  }
+},
+{
+  "model": "interactions.shortlist",
+  "pk": 2,
+  "fields": {
+    "user": 10,
+    "target_profile": 2,
+    "created_at": "2025-10-02T13:18:21.475Z"
+  }
+},
+{
+  "model": "interactions.connectionrequest",
+  "pk": 1,
+  "fields": {
+    "sender": 3,
+    "receiver": 6,
+    "status": "accepted",
+    "message": "",
+    "created_at": "2025-09-29T15:14:49.217Z"
+  }
+},
+{
+  "model": "interactions.connectionrequest",
+  "pk": 2,
+  "fields": {
+    "sender": 10,
+    "receiver": 3,
+    "status": "accepted",
+    "message": "hi",
+    "created_at": "2025-10-02T13:17:45.630Z"
+  }
+},
+{
+  "model": "interactions.connectionrequest",
+  "pk": 3,
+  "fields": {
+    "sender": 3,
+    "receiver": 4,
+    "status": "accepted",
+    "message": "Let’s connect",
+    "created_at": "2025-10-02T14:39:22.250Z"
+  }
+},
+{
+  "model": "interactions.connectionrequest",
+  "pk": 4,
+  "fields": {
+    "sender": 3,
+    "receiver": 5,
+    "status": "accepted",
+    "message": "Let’s connect",
+    "created_at": "2025-10-02T14:46:19.302Z"
+  }
+},
+{
+  "model": "interactions.connectionrequest",
+  "pk": 5,
+  "fields": {
+    "sender": 3,
+    "receiver": 3,
+    "status": "accepted",
+    "message": "Hi, let’s connect!",
+    "created_at": "2025-10-02T14:55:39.825Z"
+  }
+},
+{
+  "model": "interactions.connectionrequest",
+  "pk": 6,
+  "fields": {
+    "sender": 3,
+    "receiver": 10,
+    "status": "accepted",
+    "message": "Let’s connect",
+    "created_at": "2025-10-02T14:57:15.466Z"
+  }
+},
+{
+  "model": "interactions.connectionrequest",
+  "pk": 7,
+  "fields": {
+    "sender": 10,
+    "receiver": 4,
+    "status": "accepted",
+    "message": "Let’s connect",
+    "created_at": "2025-10-02T15:01:21.714Z"
+  }
+},
+{
+  "model": "chat.message",
+  "pk": 1,
+  "fields": {
+    "sender": 3,
+    "receiver": 6,
+    "text": "hello",
+    "created_at": "2025-09-29T15:15:15.647Z"
+  }
+},
+{
+  "model": "chat.message",
+  "pk": 2,
+  "fields": {
+    "sender": 10,
+    "receiver": 6,
+    "text": "hi i am new user",
+    "created_at": "2025-10-02T13:42:23.843Z"
+  }
+},
+{
+  "model": "chat.message",
+  "pk": 3,
+  "fields": {
+    "sender": 12,
+    "receiver": 5,
+    "text": "hi",
+    "created_at": "2025-10-04T12:54:54.920Z"
+  }
+},
+{
+  "model": "chat.message",
+  "pk": 4,
+  "fields": {
+    "sender": 10,
+    "receiver": 5,
+    "text": "hi",
+    "created_at": "2025-10-04T13:03:58.833Z"
+  }
+},
+{
+  "model": "chat.message",
+  "pk": 5,
+  "fields": {
+    "sender": 10,
+    "receiver": 3,
+    "text": "hi",
+    "created_at": "2025-10-04T13:16:49.741Z"
+  }
+},
+{
+  "model": "chat.message",
+  "pk": 6,
+  "fields": {
+    "sender": 3,
+    "receiver": 10,
+    "text": "i am fine",
+    "created_at": "2025-10-04T13:17:53.053Z"
+  }
+},
+{
+  "model": "chat.message",
+  "pk": 7,
+  "fields": {
+    "sender": 10,
+    "receiver": 3,
+    "text": "hi",
+    "created_at": "2025-10-04T13:23:09.675Z"
+  }
+},
+{
+  "model": "chat.message",
+  "pk": 8,
+  "fields": {
+    "sender": 10,
+    "receiver": 3,
+    "text": "how r u",
+    "created_at": "2025-10-04T13:26:57.773Z"
+  }
+},
+{
+  "model": "chat.message",
+  "pk": 9,
+  "fields": {
+    "sender": 10,
+    "receiver": 3,
+    "text": "how r u",
+    "created_at": "2025-10-04T13:33:17.102Z"
+  }
+},
+{
+  "model": "chat.message",
+  "pk": 10,
+  "fields": {
+    "sender": 10,
+    "receiver": 3,
+    "text": "hello",
+    "created_at": "2025-10-04T13:34:11.340Z"
+  }
+},
+{
+  "model": "chat.message",
+  "pk": 11,
+  "fields": {
+    "sender": 10,
+    "receiver": 4,
+    "text": "hi",
+    "created_at": "2025-10-04T13:37:19.529Z"
+  }
+},
+{
+  "model": "chat.message",
+  "pk": 12,
+  "fields": {
+    "sender": 3,
+    "receiver": 10,
+    "text": "did u had tea",
+    "created_at": "2025-10-04T13:38:51.504Z"
+  }
+},
+{
+  "model": "chat.message",
+  "pk": 13,
+  "fields": {
+    "sender": 10,
+    "receiver": 3,
+    "text": "yes",
+    "created_at": "2025-10-04T13:39:01.860Z"
+  }
+},
+{
+  "model": "chat.message",
+  "pk": 14,
+  "fields": {
+    "sender": 10,
+    "receiver": 4,
+    "text": "how r u",
+    "created_at": "2025-10-04T14:23:13.915Z"
+  }
+},
+{
+  "model": "chat.message",
+  "pk": 15,
+  "fields": {
+    "sender": 3,
+    "receiver": 10,
+    "text": "i am fine",
+    "created_at": "2025-10-04T14:23:43.689Z"
+  }
+},
+{
+  "model": "chat.message",
+  "pk": 16,
+  "fields": {
+    "sender": 14,
+    "receiver": 6,
+    "text": "hi",
+    "created_at": "2025-10-06T13:05:14.667Z"
+  }
+},
+{
+  "model": "chat.message",
+  "pk": 17,
+  "fields": {
+    "sender": 14,
+    "receiver": 6,
+    "text": "hello, how r u?",
+    "created_at": "2025-10-06T13:06:07.263Z"
+  }
+},
+{
+  "model": "chat.message",
+  "pk": 18,
+  "fields": {
+    "sender": 6,
+    "receiver": 14,
+    "text": "hello, i am fine and u",
+    "created_at": "2025-10-06T13:06:46.803Z"
+  }
+}

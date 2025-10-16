@@ -1,0 +1,162 @@
+/* === Reset === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* =========================================================
+   MATRIMONIAL SITE — GLOBAL HEADER (UNIFIED & POLISHED)
+   ========================================================= */
+
+/* --- Header Container --- */
+.site-header {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 80px; /* fixed navbar height */
+  padding: 0 1.8rem;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+}
+
+/* --- Logo --- */
+.site-logo {
+  height: 68px;         /* consistent logo height across all pages */
+  width: auto;
+  object-fit: contain;
+  display: block;
+  transition: transform 0.2s ease;
+  filter: drop-shadow(0 0 2px rgba(0,0,0,0.4));
+}
+.site-logo:hover {
+  transform: scale(1.03);
+}
+
+@media (max-width: 600px) {
+  .site-logo { height: 45px; }
+}
+
+/* --- Navbar Links --- */
+.header-right {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+}
+
+.header-right a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+  padding: 6px 0;
+  transition: color 0.3s, border-bottom 0.3s;
+}
+
+.header-right a:hover,
+.header-right a.active {
+  color: #ff6f61;
+  border-bottom: 2px solid #ff6f61;
+}
+
+/* --- Mobile Navbar --- */
+@media (max-width: 768px) {
+  .site-header {
+    height: 65px;
+    padding: 0 1rem;
+  }
+  .header-right {
+    justify-content: center;
+    gap: 12px;
+  }
+  .header-right a {
+    font-size: 0.85rem;
+    padding: 5px 0;
+  }
+}
+
+/* Main Content */
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 20px;
+}
+.card {
+  background: rgba(255,255,255,0.95);
+  padding: 2rem;
+  border-radius: 12px;
+  max-width: 600px;
+  width: 100%;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+.card h2 {
+  text-align: center;
+  color: #0077cc;
+  margin-bottom: 1.5rem;
+}
+.card ul { margin-left: 20px; line-height: 1.6; }
+
+/* Footer */
+footer {
+  background: rgba(0,0,0,0.85);
+  color: #ddd;
+  text-align: center;
+  padding: 1rem;
+  margin-top: auto;  /* pushes footer down */
+}
+
+/* Main Section */
+main { display: flex; justify-content: center; padding: 120px 20px 60px; }
+.card {
+  background: rgba(255,255,255,0.95);
+  padding: 2rem;
+  border-radius: 12px;
+  max-width: 900px;
+  width: 100%;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+.card h2 { text-align: center; color: #0077cc; margin-bottom: 1.5rem; }
+.card p { line-height: 1.6; margin-bottom: 1rem; }
+
+/* FAQ or Contact List */
+.card ul {
+  list-style: disc;
+  margin-left: 1.5rem;
+  color: #444;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .header-right {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+  .header-right a {
+    font-size: 0.85rem;
+    padding: 6px 10px;
+  }
+}
+
+footer {
+  font-size: 0.85rem;
+  padding: 0.6rem 0.3rem;
+}

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login - Matrimonial Site</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Matrimonial Site - Find your perfect match with our secure and easy-to-use platform.">
+  <meta name="keywords" content="matrimony, marriage, matchmaking, relationships, chat, partner, wedding">
+  <meta name="author" content="Matrimonial Site Team">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Matrimonial Site - Find Your Perfect Match">
+  <meta property="og:description" content="Join our matrimonial platform to connect with verified matches and start your journey today.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yourdomain.com">
+  <meta property="og:image" content="https://yourdomain.com/assets/images/logo.png">
+
+  <link rel="icon" type="image/png" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./logo/logo.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="header-left"></div>
+    <nav class="header-right">
+      <a href="./index.html">Home</a>
+      <a href="./login.html">Login</a>
+      <a href="./register.html">Register</a>
+      <a href="./matches.html">Matches</a>
+      <a href="./chat.html">Chat</a>
+      <a href="./menu.html">Menu</a>
+    </nav>
+  </header>
+
+  <main class="auth-hero">
+    <div class="auth-overlay">
+      <section class="card login-box">
+        <h2>Sign In</h2>
+
+        <form id="loginForm">
+          <input id="email" type="text" name="email" placeholder="Email" required>
+          <input id="password" type="password" name="password" placeholder="Password" required>
+
+          <div class="login-options">
+            <label><input type="checkbox"> Remember Me</label>
+            <a href="./forgot_password.html">Forgot Password?</a>
+          </div>
+
+          <button type="submit">Login</button>
+
+          <div class="divider">or continue with</div>
+
+          <!-- Social login buttons -->
+          <button type="button" class="social-btn google">Continue with Google</button>
+          <button type="button" class="social-btn otp">Continue with Mobile OTP</button>
+          <button type="button" class="social-btn email">Continue with Email</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Matrimonial Site</p>
+  </footer>
+
+  <!-- ✅ Google Sign-In SDK -->
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+
+  <!-- ✅ Google config (replace YOUR_CLIENT_ID) -->
+  <div id="g_id_onload"
+       data-client_id="YOUR_GOOGLE_CLIENT_ID"
+       data-context="signin"
+       data-ux_mode="popup"
+       data-callback="handleGoogleLogin">
+  </div>
+
+  <!-- ✅ Your JS -->
+   <script src="https://accounts.google.com/gsi/client" async defer></script>
+  <script src="./scripts/login.js"></script>
+  <script src="./logo/logo.js"></script>
+</body>
+</html>

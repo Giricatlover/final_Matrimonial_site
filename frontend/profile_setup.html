@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Setup - Matrimonial Site</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Matrimonial Site - Find your perfect match with our secure and easy-to-use platform.">
+  <meta name="keywords" content="matrimony, marriage, matchmaking, relationships, chat, partner, wedding">
+  <meta name="author" content="Matrimonial Site Team">
+
+  <!-- Open Graph for Social Media -->
+  <meta property="og:title" content="Matrimonial Site - Find Your Perfect Match">
+  <meta property="og:description" content="Join our matrimonial platform to connect with verified matches and start your journey today.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yourdomain.com">
+  <meta property="og:image" content="https://yourdomain.com/assets/images/logo.png">
+
+  <link rel="icon" type="image/png" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="./profile_setup.css">
+  <link rel="stylesheet" href="./logo/logo.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-left"></div>
+    <nav class="header-right">
+        <a href="./index.html">Home</a>
+        <a href="./login.html">Login</a>
+        <a href="./register.html">Register</a>
+        <a href="./matches.html">Matches</a>
+        <a href="./chat.html">Chat</a>
+        <a href="./menu.html">Menu</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card profile-box">
+      <h2>Setup Your Profile</h2>
+      <form id="profileForm" enctype="multipart/form-data">
+        
+        <label>Full Name</label>
+        <input type="text" name="full_name" placeholder="Enter your name" required />
+
+        <label>Age</label>
+        <input type="number" name="age" min="18" max="100" placeholder="Enter your age" required />
+
+        <label>Gender</label>
+        <select name="gender" required>
+          <option value="">Select...</option>
+          <option value="Male">Male</option>
+          <option value="Female">Female</option>
+          <option value="Other">Other</option>
+        </select>
+
+        <label>Email</label>
+        <input type="email" name="email" placeholder="Enter your email" required />
+
+        <label>Bio</label>
+        <textarea name="bio" placeholder="Tell something about yourself..." rows="4" required></textarea>
+
+        <label>Upload Photo</label>
+        <input type="file" name="image" accept="image/*" required />
+
+        <button type="submit">Save Profile</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Matrimonial Site</p>
+  </footer>
+
+  <script src="./scripts/profile_setup.js"></script>
+  <script src="./logo/logo.js"></script>
+</body>
+</html>

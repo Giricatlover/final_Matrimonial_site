@@ -1,0 +1,370 @@
+/* =========================================================
+   MATRIMONIAL SITE — UNIFIED FRONTEND STYLES
+   (Home + Login + Register + Matches + Chat + Menu + Profile)
+   ========================================================= */
+
+/* === RESET & BASE === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  overflow-x: hidden;
+  font-family: 'Poppins', sans-serif;
+  background: #000;
+}
+
+/* =========================================================
+   MATRIMONIAL SITE — GLOBAL HEADER (UNIFIED & POLISHED)
+   ========================================================= */
+
+/* --- Header Container --- */
+.site-header {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 80px; /* fixed navbar height */
+  padding: 0 1.8rem;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+}
+
+/* === FIXED RESPONSIVE LOGO SIZE (consistent across all pages) === */
+.site-logo {
+  height: 70px;        /* balanced for desktop */
+  width: 170px;        /* proportional width for readability */
+  object-fit: contain;
+  display: block;
+  margin-top: 2px;
+  transition: transform 0.25s ease;
+  filter: drop-shadow(0 0 3px rgba(0,0,0,0.4));
+}
+
+.site-logo:hover {
+  transform: scale(1.05);
+}
+
+/* === Mobile Optimization === */
+@media (max-width: 768px) {
+  .site-logo {
+    height: 55px;      /* slightly smaller for compact nav */
+    width: 135px;      /* keeps same proportions */
+  }
+}
+
+@media (max-width: 480px) {
+  .site-logo {
+    height: 50px;
+    width: 120px;
+  }
+}
+
+/* --- Navbar Links --- */
+.header-right {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+}
+
+.header-right a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+  padding: 6px 0;
+  transition: color 0.3s, border-bottom 0.3s;
+}
+
+.header-right a:hover,
+.header-right a.active {
+  color: #ff6f61;
+  border-bottom: 2px solid #ff6f61;
+}
+
+/* --- Mobile Navbar --- */
+@media (max-width: 768px) {
+  .site-header {
+    height: 65px;
+    padding: 0 1rem;
+  }
+  .header-right {
+    justify-content: center;
+    gap: 12px;
+  }
+  .header-right a {
+    font-size: 0.85rem;
+    padding: 5px 0;
+  }
+}
+
+/* Mobile Navbar */
+@media (max-width: 768px) {
+  .header-right {
+    justify-content: center;
+    gap: 12px;
+  }
+  .header-right a {
+    font-size: 0.88rem;
+    padding: 5px 0;
+  }
+}
+
+/* =========================================================
+   FOOTER (GLOBAL)
+   ========================================================= */
+footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #ddd;
+  background: rgba(0,0,0,0.75);
+  border-top: 1px solid rgba(255,255,255,0.1);
+  padding: 0.7rem 0.4rem;
+}
+
+/* =========================================================
+   HOME PAGE — HERO SECTION
+   ========================================================= */
+.hero {
+  height: 100vh;
+  width: 100%;
+  background: url("./images/WhatsApp\ Image\ 2025-09-26\ at\ 8.34.39\ PM.jpeg") center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  position: relative;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.5), rgba(0,0,0,0.15));
+}
+.hero-overlay {
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+  padding: 20px;
+}
+.hero h2 {
+  font-size: 2.6rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  color: #f1f1f1;
+}
+
+/* Buttons */
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.hero-buttons .btn {
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 1.05rem;
+  color: #fff;
+  background: #ff6f61;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+.hero-buttons .btn:hover {
+  background: #e85b4f;
+  transform: translateY(-3px);
+}
+.hero-buttons .btn.secondary {
+  background: #fff;
+  color: #ff6f61;
+  border: 2px solid #ff6f61;
+}
+.hero-buttons .btn.secondary:hover {
+  background: #ff6f61;
+  color: #fff;
+}
+
+/* =========================================================
+   LOGIN PAGE
+   ========================================================= */
+.auth-hero {
+  position: relative;
+  height: 100vh;
+  background: url("./images/carly-rae-hobbins-zNHOIzjJiyA-unsplash.jpg") center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.auth-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+}
+.auth-overlay { position: relative; z-index: 1; }
+
+.login-box {
+  background: rgba(255,255,255,0.95);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+  max-width: 400px;
+  width: 90%;
+  text-align: center;
+  animation: fadeIn 0.8s ease;
+}
+.login-box h2 {
+  color: #333;
+  margin-bottom: 1rem;
+}
+.login-box input {
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+.login-box button[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  background: #ff6f61;
+  color: #fff;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.login-box button[type="submit"]:hover {
+  background: #e85b4f;
+}
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  margin: 12px 0 15px;
+}
+.divider {
+  margin: 15px 0;
+  font-size: 0.9rem;
+  color: #555;
+  position: relative;
+  text-align: center;
+}
+.divider::before, .divider::after {
+  content: "";
+  height: 1px;
+  width: 40%;
+  background: #ccc;
+  position: absolute;
+  top: 50%;
+}
+.divider::before { left: 0; }
+.divider::after { right: 0; }
+
+/* Social Buttons */
+.social-btn {
+  margin-top: 8px;
+  padding: 10px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+}
+.social-btn.google { background: #db4437; color: #fff; }
+.social-btn.otp { background: #f4b400; color: #fff; }
+.social-btn.email { background: #0f9d58; color: #fff; }
+.social-btn:hover { opacity: 0.9; }
+
+/* =========================================================
+   REGISTER PAGE
+   ========================================================= */
+.auth-container {
+  display: flex;
+  height: 100vh;
+  margin-top: 70px; /* prevent header overlap */
+}
+.auth-image {
+  flex: 1;
+  background: url("./images/WhatsApp\ Image\ 2025-09-26\ at\ 8.34.38\ PM.jpeg") center/cover no-repeat;
+}
+.auth-form {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff;
+}
+.register-box {
+  max-width: 400px;
+  width: 90%;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+@media (max-width: 768px) {
+  .auth-container { flex-direction: column; }
+  .auth-image { height: 40vh; }
+  .auth-form { height: 60vh; }
+  .hero h2 { font-size: 1.8rem; }
+  .hero p { font-size: 1rem; }
+}
+
+@media (max-width: 600px) {
+  .hero { height: 80vh; padding: 1rem; }
+  .login-box, .register-box { width: 95%; }
+  footer { font-size: 0.8rem; padding: 0.6rem; }
+}
+
+@media (max-width: 768px) {
+  .logo-icon {
+    width: 34px;
+    height: 34px;
+    filter: drop-shadow(0 0 4px rgba(255, 180, 0, 0.4));
+  }
+
+  .logo-text {
+    font-size: 18px;
+  }
+
+  .hero h1 {
+    font-size: 22px;
+    line-height: 1.3;
+    margin: 12px 0;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+
+  .hero-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+}

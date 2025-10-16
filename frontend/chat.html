@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chat - Matrimonial Site</title>
+  <!-- SEO Meta Tags -->
+<meta name="description" content="Matrimonial Site - Find your perfect match with our secure and easy-to-use platform.">
+<meta name="keywords" content="matrimony, marriage, matchmaking, relationships, chat, partner, wedding">
+<meta name="author" content="Matrimonial Site Team">
+
+<!-- Open Graph for Social Media -->
+<meta property="og:title" content="Matrimonial Site - Find Your Perfect Match">
+<meta property="og:description" content="Join our matrimonial platform to connect with verified matches and start your journey today.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yourdomain.com">
+<meta property="og:image" content="https://yourdomain.com/assets/images/logo.png">
+  <link rel="icon" type="image/png" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="./chat.css">
+  <link rel="stylesheet" href="./logo/logo.css">
+</head>
+<body>
+  <!-- ================= Header ================= -->
+  <header class="site-header">
+    <div class="header-left"></div>
+    <nav class="header-right">
+      <a href="./index.html">Home</a>
+      <a href="./login.html">Login</a>
+      <a href="./register.html">Register</a>
+      <a href="./matches.html">Matches</a>
+      <a href="./chat.html" class="active">Chat</a>
+      <a href="./menu.html">Menu</a>
+    </nav>
+  </header>
+
+  <!-- ================= Chat Section ================= -->
+  <main>
+    <section class="card chat-box">
+      <!-- Chat Header -->
+      <div id="chatWithName" class="chat-header"></div>
+
+      <!-- Messages -->
+      <div id="chatMessages" class="chat-messages"></div>
+
+      <!-- Input Box -->
+      <form id="chatForm" class="chat-input">
+        <input type="text" id="chatInput" placeholder="Type your message..." required />
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- ================= Footer ================= -->
+  <footer>
+    <p>© 2025 Matrimonial Site</p>
+  </footer>
+
+
+  <script src="./scripts/chat.js"></script>
+  <script src="./logo/logo.js"></script>
+</body>
+</html>
