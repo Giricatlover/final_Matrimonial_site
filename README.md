@@ -37,4 +37,4 @@ Open frontend/index.html in browser
 Currently in testing phase and running on local server.
 
 ## 👩‍💻 My Role
-Worked on backend development, API creation, authentication, and integration between frontend and database.
+This was a team project. My role was backend development, API creation, authentication, and integrating frontend with the database.
