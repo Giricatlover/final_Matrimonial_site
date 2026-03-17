@@ -29,36 +29,39 @@
         <a href="./chat.html">Chat</a>
         <a href="./menu.html">Menu</a>
     </nav>
-  </header>
+    </header>
 
-  <!-- Split container -->
   <main class="auth-container">
-    <!-- Left half: image -->
-    <div class="auth-image"></div>
 
-    <!-- Right half: form -->
-    <div class="auth-form">
-      <section class="card register-box">
-        <h2>Create Account</h2>
-        <form id="registerForm">
-          <input type="text" name="username" placeholder="Full Name" required />
-          <input type="email" name="email" placeholder="Email" required />
-          <input type="password" name="password" placeholder="Password" required />
-          <input type="password" name="confirmPassword" placeholder="Confirm Password" required />
+  <!-- LEFT IMAGE -->
+  <div class="auth-image"></div>
 
-          <button type="submit">Register</button>
+  <!-- RIGHT FORM -->
+  <div class="auth-form">
+    <section class="register-box">
+      <h2>Create Account</h2>
 
-          <p class="form-note">
-            Already have an account? <a href="./login.html">Login here</a>
-          </p>
-        </form>
-      </section>
-    </div>
-  </main>
+      <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="password" placeholder="Password" required>
+        <input type="password" placeholder="Confirm Password" required>
 
-  <footer>
-    <p>© 2025 Matrimonial Site</p>
-  </footer>
+        <button type="submit">Register</button>
+
+        <p class="form-note">
+          Already have an account?
+          <a href="./login.html">Login here</a>
+        </p>
+      </form>
+    </section>
+  </div>
+
+</main>
+
+<footer>
+  © 2025 Matrimonial Site
+</footer>
 
   <script src="./scripts/register.js"></script>
   <script src="./logo/logo.js"></script>
